@@ -1,0 +1,17 @@
+{
+  "comparator-and-nanoda-032.log": {
+    "archival_sha256": "be0685da7de95394bcac278e9bc75b89e620ef54f0564b744799dd773482ecdb",
+    "excerpt_sha256": "544ab7cc70de1518eab2066db6047cb34da3ffa525378d0a34382a659c35b4c6",
+    "selection": "Only build, kernel verdict and unsuccessful parser/launcher lines retained."
+  },
+  "comparator-and-nanoda-ndjson.log": {
+    "archival_sha256": "2d8b5794d481a916fe6692f70bb5567d97bcd78ec3121e32146ac0b777c1292f",
+    "excerpt_sha256": "6f71c64d74bae5d3bd595c6db7d9193d2a5dab102b711292891e1274a94e948f",
+    "selection": "Only build, kernel verdict and unsuccessful parser/launcher lines retained."
+  },
+  "initial-launcher": {
+    "archival_sha256": "ee5762c2a777f7d75d3796172b9a10499b79673b3f0a060b64d5a6701d278116",
+    "excerpt_sha256": "9d35c7498cc84d5c20d1bff1f1f941c47bc8962bd336b7abaff146a694246e70",
+    "selection": "Build and export headings and exception lines; omitted environment paths and revision identifiers."
+  }
+}

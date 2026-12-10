@@ -1,0 +1,12 @@
+Build completed successfully (30 jobs).
+Build completed successfully (2737 jobs).
+Build completed successfully (2994 jobs).
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+Build completed successfully (2996 jobs).
+Build completed successfully (2737 jobs).
+Build completed successfully (2994 jobs).
+Error: invalid digit found in string
+Running nanoda kernel on solution
+uncaught exception: resource vanished (error code: 32, broken pipe)

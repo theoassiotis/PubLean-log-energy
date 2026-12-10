@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "paper": {
+    "title": "On non-monotonicity of logarithmic energy for random matrices",
+    "arxiv": "2607.24170v2",
+    "url": "https://arxiv.org/html/2607.24170v2",
+    "sha256": "aba51fdc14916eac00c1c9cd36e8dfacd489f5683a89601b00c5618c9e99f6cf"
+  },
+  "mathematical_source_sha256": "022a6eb7da8db576a0c8b1c775eb2bba5272c4b777e3b4a3266c17249315fb72",
+  "lean": "leanprover/lean4:v4.24.0",
+  "external_packages": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "99657ad92e23804e279f77ea6dbdeebaa1317b98"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "d768126816be17600904726ca7976b185786e6b9"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "556caed0eadb7901e068131d1be208dd907d07a2"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "725ac8cd67acd70a7beaf47c3725e23484c1ef50"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "dea6a3361fa36d5a13f87333dc506ada582e025c"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "91c18fa62838ad0ab7384c03c9684d99d306e1da"
+    }
+  ],
+  "local_packages": []
+}

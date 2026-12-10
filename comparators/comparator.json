@@ -1,0 +1,17 @@
+{
+  "challenge_module": "comparators.Challenge",
+  "solution_module": "comparators.Solution",
+  "theorem_names": [
+    "LogEnergyComparator.finite_logarithmic_energy",
+    "LogEnergyComparator.theorem_one_one",
+    "LogEnergyComparator.theorem_one_two",
+    "LogEnergyComparator.finite_atomic_logarithmic_energy_limsup",
+    "LogEnergyComparator.logarithmic_energy_disjoint_openDisks_lower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "LogEnergyComparator.finite_logarithmic_energy",
+      "signature": "theorem finite_logarithmic_energy :\n    ∀ (μ : Measure ℝ) [IsProbabilityMeasure μ]\n    (f : ℝ → ℝ≥0∞) (M : ℝ≥0),\n    AEMeasurable f (volume : Measure ℝ) →\n    μ = (volume : Measure ℝ).withDensity f →\n    (∀ᵐ x ∂(volume : Measure ℝ), f x ≤ (M : ℝ≥0∞)) →\n    Integrable (fun x : ℝ => x ^ 2) μ →\n    positiveEnergy μ ≤ 2 * (M : ℝ≥0∞) ∧\n    negativeEnergy μ ≤ ENNReal.ofReal (∫ x, x ^ 2 ∂μ) ∧\n    (∫⁻ p, (logKernel p).toENNReal + (-logKernel p).toENNReal\n      ∂(μ.prod μ)) < ⊤ ∧\n    ∃ e : ℝ, (positiveEnergy μ : EReal) -\n      (negativeEnergy μ : EReal) = (e : EReal)",
+      "signature_token_sha256": "e6944db5888dc86f52f8aa04f5091687c56b60d7229a4d8da648cf869229ed6d",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "LogEnergyComparator.theorem_one_one",
+      "signature": "theorem theorem_one_one :\n    ∀ {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]\n    (W : UpperIndex → Ω → ℝ),\n    (∀ u, Measurable (W u)) →\n    iIndepFun W P →\n    (∀ u, Measure.map (W u) P = semicircleMeasure) →\n    ∃ (ρ : ℕ+ → Measure ℝ) (energy : ℕ+ → ℝ),\n      (∀ n k, Measurable (eigenvalue W n k)) ∧\n      (∀ n (B : Set ℝ), MeasurableSet B →\n        ρ n B = ∫⁻ ω, empiricalMeasure W n ω B ∂P) ∧\n      (∀ u, Integrable (W u) P ∧ (∫ ω, W u ω ∂P) = 0 ∧\n        Integrable (fun ω => (W u ω) ^ 2) P ∧ (∫ ω, (W u ω) ^ 2 ∂P) = 1) ∧\n      (∀ n, IsProbabilityMeasure (ρ n) ∧\n        (∃ K : Set ℝ, IsCompact K ∧ ρ n Kᶜ = 0) ∧\n        (∃ (f : ℝ → ℝ≥0∞) (M : ℝ≥0), AEMeasurable f (volume : Measure ℝ) ∧\n          ρ n = (volume : Measure ℝ).withDensity f ∧\n          (∀ᵐ x ∂(volume : Measure ℝ), f x ≤ (M : ℝ≥0∞))) ∧\n        Integrable (fun x : ℝ => x ^ 2) (ρ n) ∧ (∫ x, x ^ 2 ∂(ρ n)) = 1 ∧\n        positiveEnergy (ρ n) < ⊤ ∧ negativeEnergy (ρ n) < ⊤ ∧\n        (positiveEnergy (ρ n) : EReal) - (negativeEnergy (ρ n) : EReal) = (energy n : EReal)) ∧\n      ρ 1 = semicircleMeasure ∧\n      0 < ρ 2 (Ioi 2) ∧\n      let F : ℕ+ → ℝ := fun n => (1 / 2 : ℝ) * (∫ x, x ^ 2 ∂(ρ n)) + energy n\n      (p0 ^ 3 / 2) * (3 / 4 - Real.log 2) ≤ F 2 - F 1 ∧\n      0 < (p0 ^ 3 / 2) * (3 / 4 - Real.log 2) ∧ F 1 = 3 / 4",
+      "signature_token_sha256": "a2e458e9ba972c1c494278074760d77de4bde8a32242ee85f7211004925640af",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "LogEnergyComparator.theorem_one_two",
+      "signature": "theorem theorem_one_two :\n    ∀ {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]\n    (X : Ω → ℝ) (G : Ω → ℂ) (A : MatrixFamily Ω),\n    Measurable X → Measurable G → IndepFun X G P →\n    Measure.map X P = bernoulliMeasure → Measure.map G P = gaussianMeasure →\n    (∀ (n : ℕ+) (ε : NoiseScale) (ij : Fin (n : ℕ) × Fin (n : ℕ)), Measurable (fun ω => A n ε ω ij.1 ij.2)) →\n    (∀ (n : ℕ+) (ε : NoiseScale), iIndepFun (fun ij : Fin (n : ℕ) × Fin (n : ℕ) =>\n      fun ω => A n ε ω ij.1 ij.2) P) →\n    (∀ (n : ℕ+) (ε : NoiseScale) (ij : Fin (n : ℕ) × Fin (n : ℕ)),\n      Measure.map (fun ω => A n ε ω ij.1 ij.2) P = Measure.map (regularizedEntry X G ε) P) →\n    ∃ (ν : ℕ+ → NoiseScale → Measure ℂ) (energy : ℕ+ → NoiseScale → ℝ),\n      (∀ ε, Measurable (regularizedEntry X G ε) ∧\n        Integrable (regularizedEntry X G ε) P ∧ (∫ ω, regularizedEntry X G ε ω ∂P) = 0 ∧\n        Integrable (fun ω => ‖regularizedEntry X G ε ω‖ ^ 2) P ∧\n        (∫ ω, ‖regularizedEntry X G ε ω‖ ^ 2 ∂P) = 1) ∧\n      (∀ ε, Measure.map (regularizedEntry X G ε) P =\n          (volume : Measure ℂ).withDensity (fun z => ENNReal.ofReal (entryDensity ε z)) ∧\n        (∀ z, 0 < entryDensity ε z) ∧ AnalyticOnNhd ℝ (entryDensity ε) Set.univ ∧\n        (∀ k : ℕ, Integrable (fun ω => ‖regularizedEntry X G ε ω‖ ^ k) P) ∧\n        (∃ c C : ℝ, 0 < c ∧ 0 < C ∧ ∀ t : ℝ, 0 ≤ t →\n          P {ω | t < ‖regularizedEntry X G ε ω‖} ≤ ENNReal.ofReal (C * Real.exp (-c * t ^ 2)))) ∧\n      (∀ (n : ℕ+) (ε : NoiseScale) (B : Set ℂ), MeasurableSet B →\n        Measurable (fun ω => empiricalMeasure A n ε ω B) ∧\n        ν n ε B = ∫⁻ ω, empiricalMeasure A n ε ω B ∂P) ∧\n      (∀ (n : ℕ+) (ε : NoiseScale), IsProbabilityMeasure (ν n ε) ∧\n        Integrable (fun z : ℂ => ‖z‖ ^ 2) (ν n ε) ∧\n        positiveEnergy (ν n ε) < ⊤ ∧ negativeEnergy (ν n ε) < ⊤ ∧\n        (positiveEnergy (ν n ε) : EReal) - (negativeEnergy (ν n ε) : EReal) =\n          (energy n ε : EReal)) ∧\n      ∃ ε₀ : ℝ, 0 < ε₀ ∧ ∀ ε : NoiseScale, ε.val < ε₀ →\n        (∫ z : ℂ, ‖z‖ ^ 2 ∂(ν 2 ε)) + energy 2 ε <\n          (∫ z : ℂ, ‖z‖ ^ 2 ∂(ν 3 ε)) + energy 3 ε",
+      "signature_token_sha256": "ac74743d252ce121e67c33607a2c05d2bcf85bf51c46f2bc8343ea2e4ecf41d7",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "LogEnergyComparator.finite_atomic_logarithmic_energy_limsup",
+      "signature": "theorem finite_atomic_logarithmic_energy_limsup (q : NoiseScale → ProbabilityMeasure ℂ)\n    (α : ProbabilityMeasure ℂ) (hlim : Tendsto q noiseZeroFilter (𝓝 α))\n    (hfinite : ∃ K : Set ℂ, K.Finite ∧ (α : Measure ℂ) Kᶜ = 0) (C : ℝ≥0)\n    (hdensity : ∀ ε : NoiseScale, ε.val < 1 → ∃ f : ℂ → ℝ≥0∞,\n      AEMeasurable f (volume : Measure ℂ) ∧ (q ε : Measure ℂ) = (volume : Measure ℂ).withDensity f ∧\n      ∀ᵐ z ∂(volume : Measure ℂ), f z ≤ (C : ℝ≥0∞) / ENNReal.ofReal (ε.val ^ 2))\n    (hm2 : ∀ ε : NoiseScale, ε.val < 1 → Integrable (fun z : ℂ => ‖z‖ ^ 2) (q ε : Measure ℂ)) :\n    ∃ e : NoiseScale → ℝ,\n      (∀ ε : NoiseScale, ε.val < 1 → (positiveEnergy (q ε : Measure ℂ) : EReal) -\n        (negativeEnergy (q ε : Measure ℂ) : EReal) = (e ε : EReal)) ∧\n      noiseZeroFilter.limsup (fun ε => ((e ε / Real.log (1 / ε.val) : ℝ) : EReal)) ≤\n        ((collisionProbability (α : Measure ℂ)).toReal : EReal)",
+      "signature_token_sha256": "c16fe10b07f85d02acfe567ece245ccdb1be31fc377bdc746557919ffa93b157",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "LogEnergyComparator.logarithmic_energy_disjoint_openDisks_lower",
+      "signature": "theorem logarithmic_energy_disjoint_openDisks_lower {ι : Type*} [Fintype ι]\n    (μ : Measure ℂ) [IsProbabilityMeasure μ] (hm2 : Integrable (fun z : ℂ => ‖z‖ ^ 2) μ)\n    (c : ι → ℂ) (r : ℝ) (hr : 0 < r) (hrsmall : r < 1 / 2)\n    (hdisj : Pairwise (fun i j => Disjoint (Metric.ball (c i) r) (Metric.ball (c j) r))) :\n    ((∑ i, (μ (Metric.ball (c i) r)).toReal ^ 2 * Real.log (1 / (2 * r)) -\n      ∫ z : ℂ, ‖z‖ ^ 2 ∂μ : ℝ) : EReal) ≤\n      (positiveEnergy μ : EReal) - (negativeEnergy μ : EReal)",
+      "signature_token_sha256": "460596e7c456f4cf7067dac1fef4e026ec7b77888386297876edb65e3c238a04",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "defining_sources": [
+    "LogEnergyPilot/Definitions.lean",
+    "LogEnergyPilot/Theorem11/Model.lean",
+    "LogEnergyPilot/Theorem12/Model.lean"
+  ]
+}

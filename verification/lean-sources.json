@@ -1,0 +1,326 @@
+{
+  "LogEnergyPilot.lean": {
+    "executable_token_sha256": "182c7ddb9d3089a35c601c17742ce0621b7a437624f86b98846ba6ec34ec4b8c"
+  },
+  "LogEnergyPilot/Definitions.lean": {
+    "executable_token_sha256": "a90a71f71b85a0163b2b2d0c5b96dff84d678df87151b40d63e384e67242af7f"
+  },
+  "LogEnergyPilot/Estimates.lean": {
+    "executable_token_sha256": "03d8ed1f31ddc63c3fbf830eaa28b4fe7a7aec8760ba4d085d6e68947f7009ae"
+  },
+  "LogEnergyPilot/Frozen/FiniteEnergy.lean": {
+    "executable_token_sha256": "29b84c832d44f1a7a8149fff9b451653d5b9ead8ee322fc5a521ae45c10a26ae"
+  },
+  "LogEnergyPilot/LocalSingularity.lean": {
+    "executable_token_sha256": "54e2dfd9e0b8ec0be218113af19e3e2ce5bbeb7c7ccf7a5841c211dbc9fe8755"
+  },
+  "LogEnergyPilot/Theorem11/BoundedDensity.lean": {
+    "executable_token_sha256": "8cf6bd4954e15c02253267479cd23966f8820abab61328c1aefc800d08309072"
+  },
+  "LogEnergyPilot/Theorem11/CircleBoundary.lean": {
+    "executable_token_sha256": "5ba0fbb73140c79fd687a694ba02083dbe53c3c13495ff9f16fe3eb50be393b1"
+  },
+  "LogEnergyPilot/Theorem11/CircleExterior.lean": {
+    "executable_token_sha256": "a62a955c35ad1d645d36db3f30983b26561156dda48274cb4c8c5e02244f283f"
+  },
+  "LogEnergyPilot/Theorem11/CircleKernel.lean": {
+    "executable_token_sha256": "e899bf8e7b9362db75b535a48f547d368c012f8e14cddc654476f56b201e34c6"
+  },
+  "LogEnergyPilot/Theorem11/CircleLog.lean": {
+    "executable_token_sha256": "e7b20698d128ddcc86449b13e5efac25399d755467beb384ac6e057bad201bee"
+  },
+  "LogEnergyPilot/Theorem11/CircleLogSeries.lean": {
+    "executable_token_sha256": "f9eeb2a7331ab01643d78ba72a3c8b9b94d2035b5c4fd6c98e6d425d478986bf"
+  },
+  "LogEnergyPilot/Theorem11/CircleMoments.lean": {
+    "executable_token_sha256": "069d2716dd77c91432b7d031270531f2bbf95d55fc00bd106740fbcbc72cdbcb"
+  },
+  "LogEnergyPilot/Theorem11/CompactKernels.lean": {
+    "executable_token_sha256": "29599dae8a89b7ec94bfbd7de88be3e16121cd8abdcaec2417a208178f1232fa"
+  },
+  "LogEnergyPilot/Theorem11/CompactSupport.lean": {
+    "executable_token_sha256": "85cd04987495b7da92b9f779e10bf7686037d664cafcb356049ea67f575a12c0"
+  },
+  "LogEnergyPilot/Theorem11/EffectivePotential.lean": {
+    "executable_token_sha256": "39324f5355d323cde2a6af39cf1b73cf0282a0832dd0cc35597f81b6e5542ff6"
+  },
+  "LogEnergyPilot/Theorem11/EigenvalueMeasurable.lean": {
+    "executable_token_sha256": "fbfeb2710cd8c64981fa27448ba159891452d2c8d838c0b2e9dcd3d4df988cc2"
+  },
+  "LogEnergyPilot/Theorem11/Empirical.lean": {
+    "executable_token_sha256": "fffb1e8085ad4d4e35b6ad9334451063fb7bcc30e3c10d408991cace7b44df08"
+  },
+  "LogEnergyPilot/Theorem11/EnergyComparison.lean": {
+    "executable_token_sha256": "8e64370efba8aaa11eee6dcb661b2f0ff0ac5c3a32b84ff130974b2f60825a58"
+  },
+  "LogEnergyPilot/Theorem11/Entries.lean": {
+    "executable_token_sha256": "b1eb934ebee265a37936829e48b795e53f6dfb9011bd30e01dbf1acd7250dee6"
+  },
+  "LogEnergyPilot/Theorem11/Escape.lean": {
+    "executable_token_sha256": "59c8f15087d38a0b1ba3b7f9d4b82c6b29397a4f6d85a86244ffa808a813ad92"
+  },
+  "LogEnergyPilot/Theorem11/FiniteDensity.lean": {
+    "executable_token_sha256": "a6067d2951101a602427b2ed82d4b0d3dfa020108d5c87609c8400755adcb020"
+  },
+  "LogEnergyPilot/Theorem11/FiniteModel.lean": {
+    "executable_token_sha256": "344c8d64c650f5bb4b3c69891c7bd97e847b9964b32f4c65655bb59e0d50e67b"
+  },
+  "LogEnergyPilot/Theorem11/Frozen/TheoremOneOne.lean": {
+    "executable_token_sha256": "1c250d023e18383697247d0893b5fee73132286f29c2d1bdb63846a48d7b81b4"
+  },
+  "LogEnergyPilot/Theorem11/GramKernel.lean": {
+    "executable_token_sha256": "554bcd9f09c9ece17208bc7d48529ea3776ca0b3f8fa29cdbf73437b0e0196a4"
+  },
+  "LogEnergyPilot/Theorem11/LargeEntries.lean": {
+    "executable_token_sha256": "4a0b384d5fa3d412c9c3c4b79ac6f1c19a970c58ea7e21035a4bd2e277572a73"
+  },
+  "LogEnergyPilot/Theorem11/LogIntegral.lean": {
+    "executable_token_sha256": "a8e95085c7fd355b04e75fcd8acc4fa0745ee49da147a131a69a1a867b963a4f"
+  },
+  "LogEnergyPilot/Theorem11/LogPositivity.lean": {
+    "executable_token_sha256": "bee553c5465d49915f3a9877ea3ec94c04dd1c6bb8ab31cfc15f6540e9483e2c"
+  },
+  "LogEnergyPilot/Theorem11/LogRegularization.lean": {
+    "executable_token_sha256": "0402f6e07b34cd33479b361579a7a9a8f13e8ea0fb77f1b1105297cf723f878c"
+  },
+  "LogEnergyPilot/Theorem11/MatrixMeasurable.lean": {
+    "executable_token_sha256": "fda1fb1dabc94d730960811cb71792af5625a7ab1b1d9debf2f8a9d8249c2d5f"
+  },
+  "LogEnergyPilot/Theorem11/MeanEnergy.lean": {
+    "executable_token_sha256": "6a133bf6891110abe723c0b1ef549789133da3a0319157aa7c51354d00275bc5"
+  },
+  "LogEnergyPilot/Theorem11/MeanMeasures.lean": {
+    "executable_token_sha256": "c629254027149d2f01687da05a4bd5cafdcf9590cd3c9931782f9ae18ca5e09b"
+  },
+  "LogEnergyPilot/Theorem11/MeanMoments.lean": {
+    "executable_token_sha256": "8d699aff50c6eb92a0a76ea7b73caa7d820570bb53664e7b1239711123b40cc3"
+  },
+  "LogEnergyPilot/Theorem11/MeanPotential.lean": {
+    "executable_token_sha256": "a107d39d66409bc0b7930692e8e519d111cdd486c5023f88dcbb060108ece353"
+  },
+  "LogEnergyPilot/Theorem11/MixedLogIntegral.lean": {
+    "executable_token_sha256": "d18bca05b97ce2e8786826e6499d3f69846367cab93ba97e645559612dcc89af"
+  },
+  "LogEnergyPilot/Theorem11/Model.lean": {
+    "executable_token_sha256": "afc998d6454f8018852c3eca8cdd9fa00d34f817e17f2e9657b3dce0ee760702"
+  },
+  "LogEnergyPilot/Theorem11/Proof.lean": {
+    "executable_token_sha256": "2900ac172f552f15d8a0dd1c48d3fbb5a2bdd4c6154b6bd337c9157fd7733bff"
+  },
+  "LogEnergyPilot/Theorem11/RegularMeanEnergy.lean": {
+    "executable_token_sha256": "c78f685ddc79b78765b5271b2e1678e75cb4e1ebb35a428d2659aad12f48f035"
+  },
+  "LogEnergyPilot/Theorem11/RegularizedPositivity.lean": {
+    "executable_token_sha256": "58b3de6b8ed2fdc80395e1f91dd576849dbd0e1d36769823db01ca60734edaf6"
+  },
+  "LogEnergyPilot/Theorem11/ScalarBounds.lean": {
+    "executable_token_sha256": "43122242b6fb709ca9587fb4a33aa45acd49ad073a2d6d40ee54cfde2e8e983d"
+  },
+  "LogEnergyPilot/Theorem11/Semicircle.lean": {
+    "executable_token_sha256": "e68b79ce5691d4c4cd4a891ad2ec5fe52419707ff8f6bff5e0bcccdc97c967b3"
+  },
+  "LogEnergyPilot/Theorem11/SemicircleCircle.lean": {
+    "executable_token_sha256": "0f3c1d67765774a59846d5f5a0a3b1a68fcdcd658fa7fcfb6f8dbaeb5f5d2deb"
+  },
+  "LogEnergyPilot/Theorem11/SemicircleEnergy.lean": {
+    "executable_token_sha256": "fa91d0ad69f0c547c5a23b611b9ba3206065a2656d779ed530863bae4b2c5d5e"
+  },
+  "LogEnergyPilot/Theorem11/SemicirclePotential.lean": {
+    "executable_token_sha256": "a39b40be2c4a8e358ddc839f77b62130b373c17e44a06b05ce45ce2b6c48fafc"
+  },
+  "LogEnergyPilot/Theorem11/SpectralMoments.lean": {
+    "executable_token_sha256": "b060eb1731048e1f1b7fe1c110cfe5a976e4e86ce02b9804869ff203247446d5"
+  },
+  "LogEnergyPilot/Theorem11/SpectralShift.lean": {
+    "executable_token_sha256": "f03066fdebf90c0e1836bbbd6467a27d738cf743c5c1621751e351c8488fe506"
+  },
+  "LogEnergyPilot/Theorem11/TranslationDensity.lean": {
+    "executable_token_sha256": "0d74844ce5cd470e2616af1ddcc11a14297db12cc71695eead435874a443d092"
+  },
+  "LogEnergyPilot/Theorem12/AnalyticDensity.lean": {
+    "executable_token_sha256": "58e9bf9b4d44c113a24d4a03444b03e54a0ba2a6287e8cdca7bd5882395e9af8"
+  },
+  "LogEnergyPilot/Theorem12/AtomicCollision.lean": {
+    "executable_token_sha256": "6717f380075756a674fa1f2c6569ef6fd77fc48038d48e05ebb4604b2b5561bf"
+  },
+  "LogEnergyPilot/Theorem12/Bernoulli.lean": {
+    "executable_token_sha256": "cb9fb836b5f365b9709792df29058ac5253a9c95f1afef0520c7ad73d5c0c46e"
+  },
+  "LogEnergyPilot/Theorem12/CanonicalArrays.lean": {
+    "executable_token_sha256": "ffa715ff30a5157ae669f09e7cce4e0f2a858233d9fd8fb199eab82c3f864e6d"
+  },
+  "LogEnergyPilot/Theorem12/CanonicalShift.lean": {
+    "executable_token_sha256": "12c86ff54bfbd46ead07033f423fa5e6eac02908f77436e075b85a06b6d5353d"
+  },
+  "LogEnergyPilot/Theorem12/ClosePairLimit.lean": {
+    "executable_token_sha256": "463b6f2a6c133494a929158a3258d34263a2f16500c5659c277fdbf5baee048f"
+  },
+  "LogEnergyPilot/Theorem12/CollisionTwo.lean": {
+    "executable_token_sha256": "439c98ce5d5f004e26cc8a875865ee2df4c728856640840f538e471db4c36b5f"
+  },
+  "LogEnergyPilot/Theorem12/CommonThreeMass.lean": {
+    "executable_token_sha256": "8e3beba2b9d8835f36aa6b4001dc6ef31d9b93e6283f22a0c87c5cdab1ac3583"
+  },
+  "LogEnergyPilot/Theorem12/CommonThreePerturbation.lean": {
+    "executable_token_sha256": "3b84482b3516d04ffbee3357cc0f3759d339ab6fedb458df872e8057496489e1"
+  },
+  "LogEnergyPilot/Theorem12/ComplexGaussianOrthogonal.lean": {
+    "executable_token_sha256": "e65fb1f9f392a09ea68b5fbbab8dc0aa7d934ea4ad2a5462d2791410757dbed0"
+  },
+  "LogEnergyPilot/Theorem12/DiagonalPerturbation.lean": {
+    "executable_token_sha256": "cf19bbda9319fe2d4faef1eb1a15982f2bbe36469e58822eac5d18e171d9618a"
+  },
+  "LogEnergyPilot/Theorem12/DiskEnergyLower.lean": {
+    "executable_token_sha256": "d80ef4d6f9f8bb915a49e773230c98213ec5cc23165d2de4a7d70a3f78fcf8dd"
+  },
+  "LogEnergyPilot/Theorem12/Empirical.lean": {
+    "executable_token_sha256": "83e4c7cde857104b69223c30b2f58a786f6c6af13d5e36bd88535c57c8ae405b"
+  },
+  "LogEnergyPilot/Theorem12/EnergyCutoffUpper.lean": {
+    "executable_token_sha256": "0a899c171de4383fa1cc0361f12bbb7d44a8b87abb590229b735b1c760ff7b7b"
+  },
+  "LogEnergyPilot/Theorem12/EnergyEstimates.lean": {
+    "executable_token_sha256": "eb4f0095184725422c45b417a58fc0a37291aafdcf685fdae1c7696593756a23"
+  },
+  "LogEnergyPilot/Theorem12/EntryLaw.lean": {
+    "executable_token_sha256": "ce6d435a4eedd288afc7a3bf6a6aa1bb91058c38a4ec308e630f83ae6e9e79d7"
+  },
+  "LogEnergyPilot/Theorem12/EntryMoments.lean": {
+    "executable_token_sha256": "c17af33adedddb4e7022fcccc0af3936d1ff77d8fa626d819054957022d8b2c7"
+  },
+  "LogEnergyPilot/Theorem12/EntryProperties.lean": {
+    "executable_token_sha256": "d81bb9b072b8e0e46737c15e6612f191cd865602b399382cb7e7c9ee4047db32"
+  },
+  "LogEnergyPilot/Theorem12/EntryTails.lean": {
+    "executable_token_sha256": "5b8f7640f6ac7410c09d51956072dd0f594ecc5fd713240d78ba3a8d52158685"
+  },
+  "LogEnergyPilot/Theorem12/FinalComparison.lean": {
+    "executable_token_sha256": "bbf60d4a4c4c3d6440848ea7c14d0f62a20742c7a53cc9b0e69ee0da8366e07a"
+  },
+  "LogEnergyPilot/Theorem12/FiniteEnergy.lean": {
+    "executable_token_sha256": "6f75f0e2031166c2af3dd795bfc0c5c563da49f1dd462d07138d914554ae1c60"
+  },
+  "LogEnergyPilot/Theorem12/Frozen/TheoremOneTwo.lean": {
+    "executable_token_sha256": "9c11967ffc7dd6dceb8a6f44a58cb3f45935e900e30b771f0381c8d8aec65ab5"
+  },
+  "LogEnergyPilot/Theorem12/GaussianLaw.lean": {
+    "executable_token_sha256": "ff7b561d9b23860b1314e2878ab9362eae106b65d67f78314607bdac518bcca2"
+  },
+  "LogEnergyPilot/Theorem12/GaussianMoments.lean": {
+    "executable_token_sha256": "f9abe455d10e87bfcbfbbb2160ddd61a9030ec3975ec375a19227259f9516799"
+  },
+  "LogEnergyPilot/Theorem12/GaussianOrthogonal.lean": {
+    "executable_token_sha256": "eccdce674d9857031acf8bf087ad1acab934b0ea573cb372ede5ec1a28142e22"
+  },
+  "LogEnergyPilot/Theorem12/GaussianProjection.lean": {
+    "executable_token_sha256": "5fce2e99914772e7dc5e64b7e423dca62c6e31282e0b019eb7a613765102635c"
+  },
+  "LogEnergyPilot/Theorem12/GaussianSmoothing.lean": {
+    "executable_token_sha256": "240b96d4f99d752d654b0fca328d8ce6f0f865e483d2a2730efb7ce305dcf2e2"
+  },
+  "LogEnergyPilot/Theorem12/GaussianTrace.lean": {
+    "executable_token_sha256": "674331534f64d7df8c7f43a920b2a1cc269d7a88858f1446888971d24afd66bc"
+  },
+  "LogEnergyPilot/Theorem12/GinibreDecomposition.lean": {
+    "executable_token_sha256": "30cc04ecd7b979b1ac44ec3cb89610ad855faf0f39a6bc50e58a9c44d4b5656a"
+  },
+  "LogEnergyPilot/Theorem12/GinibreProduct.lean": {
+    "executable_token_sha256": "d3e1edc9aab4d558472b7d3539f8a33a02936a8f9b1f1948a7ab720384b7a9c3"
+  },
+  "LogEnergyPilot/Theorem12/LogScaleUpper.lean": {
+    "executable_token_sha256": "7b54797f4c0a337f2113567049d3d8486ec2d0e8d730a748aaee0e99b771bb7d"
+  },
+  "LogEnergyPilot/Theorem12/LowerAsymptotic.lean": {
+    "executable_token_sha256": "b44ef9187ba1dcf2c5b87e90ad50a5daee680d6f5a2974eb7583bb164b7fb6dd"
+  },
+  "LogEnergyPilot/Theorem12/MeanEnergyLower.lean": {
+    "executable_token_sha256": "85a1584be92ee6e5a8d641ca098f40b88bc8fc067ef90d0ce22a568ae50ee046"
+  },
+  "LogEnergyPilot/Theorem12/MeanEnergyUpper.lean": {
+    "executable_token_sha256": "9f231fe9c28726a5d6e7454b66609d0e6a516b533cce52a13b25bd4266643e00"
+  },
+  "LogEnergyPilot/Theorem12/MeanMeasures.lean": {
+    "executable_token_sha256": "daa4086d2129e8d1ac63655f1e42de707c9e5721efeca84a50ed5f820d7acee0"
+  },
+  "LogEnergyPilot/Theorem12/MeanMoments.lean": {
+    "executable_token_sha256": "6c7db19532632f2595315cc3d30057df1c0f65ae1c1ec3c03f160568edcb712d"
+  },
+  "LogEnergyPilot/Theorem12/MeasureTransforms.lean": {
+    "executable_token_sha256": "da009064c9db9d2a4d15901356882289fa82c2240fa31c2f381f90edd04769a5"
+  },
+  "LogEnergyPilot/Theorem12/Model.lean": {
+    "executable_token_sha256": "d732320c9a240f75b28c2a59aad376af3a279534a2ab12786b061dbb77c93026"
+  },
+  "LogEnergyPilot/Theorem12/OrthogonalResidual.lean": {
+    "executable_token_sha256": "3726397b299d2d3747dfdf2eb623a350794ec7a458355ede4e741d5028a4a43f"
+  },
+  "LogEnergyPilot/Theorem12/Proof.lean": {
+    "executable_token_sha256": "afa7a78a29dbb58d3c830c1887775367c7eaff65331064edfd577cb0d462b1af"
+  },
+  "LogEnergyPilot/Theorem12/Regularity.lean": {
+    "executable_token_sha256": "ad66e40e1353e85b1ac2be184766687e0ecfa6c145b29d1e32c59cc552d9b1df"
+  },
+  "LogEnergyPilot/Theorem12/RootTupleRelation.lean": {
+    "executable_token_sha256": "04770e394d61c12e232017589a4235a6a4b990514d36ba096229b3ed48f09b6b"
+  },
+  "LogEnergyPilot/Theorem12/ScalarShift.lean": {
+    "executable_token_sha256": "76f9d5da388ce5017a40efa614b52d07c71eeeb191906f3884c5de4d396feb6c"
+  },
+  "LogEnergyPilot/Theorem12/Scalars.lean": {
+    "executable_token_sha256": "27da2b748a7817ce448d3c023b62d490453dbe87eca1af912d769617582f29b4"
+  },
+  "LogEnergyPilot/Theorem12/SmallScaleSingularity.lean": {
+    "executable_token_sha256": "c9c024edc7229091268aa43cd24d5449ee00ce4ff0c8c0ccd7c80cd4b59f52cf"
+  },
+  "LogEnergyPilot/Theorem12/SmoothingEnergy.lean": {
+    "executable_token_sha256": "66228e05ce17e5bdeb7005d99526b50c1b7fdac146fe78230f16bd47fe294ae3"
+  },
+  "LogEnergyPilot/Theorem12/SpectralAveraging.lean": {
+    "executable_token_sha256": "b135fa60552fe7d00db2dac508b0e2ceaea75ccc47eae5ac4885f1848608a194"
+  },
+  "LogEnergyPilot/Theorem12/SpectralConvolution.lean": {
+    "executable_token_sha256": "9ce24c92badf3748045d73e40b56f06e10f56d21e49737192cb95b439ad9bf06"
+  },
+  "LogEnergyPilot/Theorem12/SpectralFiniteEnergy.lean": {
+    "executable_token_sha256": "76e3cb6e1911fffe4756c60c743cc83ed66b6ff383fe35887a02112b8e4bb2b1"
+  },
+  "LogEnergyPilot/Theorem12/SpectralMomentBounds.lean": {
+    "executable_token_sha256": "fe9d04ba1a26e6c2a0bb5718d87cc599a8069128c28119e155a698d1f69aefd0"
+  },
+  "LogEnergyPilot/Theorem12/SpectralProperties.lean": {
+    "executable_token_sha256": "d64f84e3294342e8b9366f5fe20d2f1cc3d70033729c94f66174a2f2dfc58f9b"
+  },
+  "LogEnergyPilot/Theorem12/SpectralTestContinuity.lean": {
+    "executable_token_sha256": "628641387895e5cff9dc75bc202ba3693bf02244f4af93cec4297e0f9a20b4ef"
+  },
+  "LogEnergyPilot/Theorem12/SpectralTests.lean": {
+    "executable_token_sha256": "3ccb90d5bfb2e7bdf607620df45717c85a840ad1c03c8a9c0bc9a312ff72b051"
+  },
+  "LogEnergyPilot/Theorem12/SpectrumEncoding.lean": {
+    "executable_token_sha256": "8bc076bc8e69d87c67e17ccde2c1f32296e6c9b4201f6ee4147ce2211b8ab43b"
+  },
+  "LogEnergyPilot/Theorem12/SpectrumMeasurable.lean": {
+    "executable_token_sha256": "902bd53febe926c2c8e0809393f352b4e0690379817571610474aca446b5ef58"
+  },
+  "LogEnergyPilot/Theorem12/ThreeRootClusters.lean": {
+    "executable_token_sha256": "cfe3263a698591f95b6599f087d38736973ffc1b42b27d9b08c10b968b6542e4"
+  },
+  "LogEnergyPilot/Theorem12/ZeroNoiseLaw.lean": {
+    "executable_token_sha256": "714e5525e1ec6f72272e74f6747a3bc69a2590b7fd5f19fa46a837226b98c8b9"
+  },
+  "LogEnergyPilot/Theorem12/ZeroNoiseLimit.lean": {
+    "executable_token_sha256": "498eba9f139b1a1fe93db9595b5c8441fefd77156ae82228203a1b9d3aedba7b"
+  },
+  "LogEnergyPilot/Theorem12/ZeroNoiseSupport.lean": {
+    "executable_token_sha256": "29b65c03bb2b8a0cede1f4e314fce736f2a205bebc5bf62e1e2395a98cb8d66e"
+  },
+  "LogEnergyPilot/Theorem12OpenDisks.lean": {
+    "executable_token_sha256": "d9806b60a0ea42900e08d823c96c502cba40cc842fbf627d8497adadadf2103d"
+  },
+  "comparators/Challenge.lean": {
+    "executable_token_sha256": "8e52f3e0fb9583f78477264ab4dcacafb4aded5d1d6531b705ea8b636a66a377"
+  },
+  "comparators/Solution.lean": {
+    "executable_token_sha256": "c7890afcfee01323f7b37152427a81909abbbab3f01ae31c701ca8767f293d80"
+  }
+}

@@ -1,0 +1,5 @@
+Build completed successfully (30 jobs).
+Build completed successfully (2737 jobs).
+Exporting #[LogEnergyComparator.finite_logarithmic_energy, LogEnergyComparator.theorem_one_one, LogEnergyComparator.theorem_one_two, LogEnergyComparator.finite_atomic_logarithmic_energy_limsup, LogEnergyComparator.logarithmic_energy_disjoint_openDisks_lower, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight] from comparators.Challenge
+uncaught exception: process 'landrun' exited with code 1
+uncaught exception: unknown module prefix 'LogEnergyComparator'
