@@ -48,11 +48,40 @@ public dependency revisions match those inputs.
 
 The lightweight inventory, token, dependency, import-closure, signature and
 placeholder checks passed. File checksums are in `verification/files.sha256`.
-Local documentation links and shell syntax were checked. No build, Comparator
-run or kernel replay was performed on this packaged snapshot. The historical
+Local documentation links and shell syntax were checked. During the 6 December
+preparation, no build, Comparator run or kernel replay was performed. The historical
 results apply through the source binding above.
 
 Evidence files contain selected build and verifier verdict lines. The selection
 retains the earlier parser and launcher failures. Original evidence and excerpt
 SHA-256 hashes are recorded in
 [archival-hashes.json](verification/evidence/archival-hashes.json).
+
+
+## Clean Cloud build · 10 December 2026
+
+Tested source commit: `86da2d0a3b3ad0a004234ec48de7d271b9d21aa0`.
+A fresh isolated clone of that release commit began without project build outputs
+or a dependency directory. Lake fetched the nine public dependencies at their
+locked revisions and restored the public Mathlib cache. All 106 project modules
+were then freshly compiled on Cloud Linux x86-64.
+
+Lean was `leanprover/lean4:v4.24.0`, compiler commit
+`797c613eb9b6d4ec95db23e3e00af9ac6657f24b`, with Mathlib
+`f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. The dependency revisions are recorded
+in the [build record](verification/evidence/clean-build-2026-12-10.json).
+
+| Command | Result |
+| --- | --- |
+| `USE_FRO_CACHE=1 lake exe cache get` | Exit 0 |
+| `lake build` | Exit 0; 2,996 jobs, 106 project modules, no warnings or errors |
+| `python3 -B verification/check.py` | Exit 0; source contracts, inventory, local import closure, signatures and pins passed |
+
+The checkout remained clean after these commands and matched all 151 reviewed
+payload files. Compilation required no companion checkout or project artifacts
+from another workspace. This run adds compilation and source-integrity evidence.
+The Comparator, axiom and independent-kernel results remain the historical
+results above; those checks were not rerun.
+
+[Build log](verification/evidence/clean-build-2026-12-10.txt) ·
+[Source-check log](verification/evidence/source-check-2026-12-10.txt)
